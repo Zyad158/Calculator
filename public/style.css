@@ -1,0 +1,177 @@
+:root {
+    --bg-color: azure;
+    --calc-color: aliceblue;
+    --btn-color: gray;
+    /* Dark Mode */
+    --dark-bg-color: #121212;
+    --dark-calc-color: #1e1e1e;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.dark-btn {
+    width: 100px;
+    height: 51px;
+    color: white;
+    background-color: var(--btn-color);
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.dark-btn:hover {
+    background-color: darkgray;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.999);
+}
+
+main{
+    position: absolute;
+    top: 80px;
+}
+
+
+.main {
+    width: 350px;
+    background-color: var(--calc-color);
+    box-shadow: 7px 4px 11px 3px gray;
+    margin: 20px;
+    -o-border-radius:10px;
+    padding: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    border-radius: 10px;
+}
+
+.extension {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.extension button {
+    height: 40px;
+    width: calc(100% / 5);
+    margin: 5px;
+    color: white;
+    background-color: var(--btn-color);
+    font-size: 20px;
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+input {
+    background-color: white;
+    color: black;
+    width: 96%;
+    height: 100px;
+    border: 1px solid;
+    border-radius: 5px;
+    margin: 5px;
+    box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.4);
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+._main {
+    display: grid;
+    grid-template-areas: "seven eight nine del clear"
+                         "four five six division add"
+                         "one two three multiply sub"
+                         "zero dot percent equal equal";
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+
+
+
+.main button {
+    height: 40px;
+    margin: 5px;
+    color: white;
+    background-color: var(--btn-color);
+    font-size: 20px;
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.main button:hover {
+    background-color: darkgray;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.999);
+}
+
+._1{grid-area: one;}
+._2{grid-area: two;}
+._3{grid-area: three;}
+._4{grid-area: four;}
+._5{grid-area: five;}
+._6{grid-area: six;}
+._7{grid-area: seven;}
+._8{grid-area: eight;}
+._9{grid-area: nine;}
+._0{grid-area: zero;}
+._dot{grid-area: dot;}
+._percent{grid-area: percent;}
+._equal{grid-area: equal;}
+._add{grid-area: add;}
+._sub{grid-area: sub;}
+._multiply{grid-area: multiply;}
+._division{grid-area: division;}
+._C{grid-area: clear;}
+._DEL{grid-area: del;}
+
+footer {
+    margin: 20px;
+    font-size: 12px;
+    background-color: #f0f0f0;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+}
+
+.dark-mode {
+    background-color: #0f172a;
+    color: white;
+}
+
+.dark-mode .main {
+    background-color: #1e293b;
+}
+
+.dark-mode .main button,
+.dark-mode .extension button {
+    background-color: #334155;
+}
+
+.dark-mode .main button:hover,
+.dark-mode .extension button:hover {
+    background-color: #475569;
+}
+
+.dark-mode footer {
+    background-color: #1e1e1e;
+    color: white;
+}
